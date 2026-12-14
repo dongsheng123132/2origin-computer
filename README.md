@@ -3,7 +3,7 @@
 
 **Maintainer / Author: He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)**
 
-本项目的官网卡片：[2Origin Computer 本源计算架构](https://www.hequbing.com/#p-2origin-computer)
+本项目在官网的专页：[2Origin Computer 本源计算架构](https://www.hequbing.com/projects/2origin-computer)
 **本源计算架构 · An open architecture for persistent AI computers.**
 
 > We don't build models. We want to build an AI computer.
@@ -143,4 +143,3 @@ U-King, 2Origin, Benxiang, Benjing, ActionParity, Academy, and OriginBus are tra
 - [格子科研计算机](https://github.com/dongsheng123132/grid-research-computer): 用阳性对照与可复跑判据，检查 AI 是否把数据库空白误当成科学发现。公开失败过程、负结果与边界。
 - [影核 · ActionParity](https://github.com/dongsheng123132/action-parity): 让 GUI、CLI、MCP 与 API 调用同一个无界面动作核心。开放规范、SDK 与可执行示例一起维护。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-2origin-computer)。
